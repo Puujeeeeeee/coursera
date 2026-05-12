@@ -1,45 +1,37 @@
-> [!CAUTION]
-> ### ⚠️ Disclaimer: For Educational Purposes Only
-> This extension was created strictly for **educational and learning purposes** to explore browser extension development, DOM manipulation, and API interception. 
-> 
-> * **No Liability:** The creator of this extension is not responsible for any consequences that may arise from using this tool.
-> * **Academic Integrity:** Coursera has strict policies regarding academic integrity. Using this tool to automatically complete courses or solve quizzes may violate Coursera's Terms of Service and Honor Code.
-> By using this open-source software, you agree that you are taking full responsibility for your own actions.
 
 # Coursera Auto Solver 🎓
 
 <div align="center">
-  <img src="icons/icon128.png" alt="Coursera Auto Solver Icon" width="128" />
-  <p><em>Speedrun your courses smoothly</em></p>
+  <img src="icons/icon128.png" alt="Coursera Auto Solver дүрс" width="128" />
+  <p><em>Хичээлүүдээ хурдан, саадгүйгээр дамжуулаарай</em></p>
 </div>
 
-![Coursera Auto Solver UI](assets/image.png)
+![Coursera Auto Solver интерфейс](assets/image.png)
 
-🎬 **[Watch the Demo on YouTube](https://www.youtube.com/watch?v=a060UX8dlHE)**
+🎬 **[YouTube дээрх жишээ бичлэгийг үзэх](https://www.youtube.com/watch?v=a060UX8dlHE)**
 
-A sleek, lightweight Chrome Extension to automate and help you navigate your Coursera courses with ease. 
+Coursera дээрх хичээлүүдээ автоматжуулж, хялбар шилжихэд туслах нимгэн, хөнгөн Chrome өргөтгөл.
 
+## ✨ Боломжууд
 
-## ✨ Features
+* **⚡ Медиа автоматаар дуусгагч:** Бүх видео, унших материал, нэмэлт файлуудыг арын процесс дээр шууд «дууссан» төлөвт оруулна. API түлхүүр эсвэл нэмэлт тохиргоо шаардлагагүй!
+* **📋 Асуулт гаргагч:** Шалгалт болон даалгаврын асуултыг хуудсаас цэвэрхэн хэлбэрээр гаргаж, хялбар хуулах боломжтой болгоно. API түлхүүр шаардахгүй!
+* **🤖 Ухаалаг шалгалтын шийдэгч:** Google Gemini API түлхүүр ашиглан нэг болон олон сонголт, текст оруулах шалгалтыг чимээгүй, шууд автоматаар бөглөнө.
 
-* **⚡ Media Auto-Completer:** Instantly mark all videos, readings, and supplements as complete in the background. No API key or setup required!
-* **📋 Question Extractor:** Neatly extracts all quiz and assignment questions from the page into a clean format so you can easily copy them. No API key needed!
-* **🤖 Smart Quiz Solver:** Automatically solves multiple choice and text-input quizzes silently and instantly using a Google Gemini AI key.
+## 🚀 Хэрхэн ашиглах вэ
 
-## 🚀 How to Use
+### 1. Өргөтгөлийг суулгах
+1. Энэ репозиторийг өөрийн компьютер руугаа `clone` хийх эсвэл татаж авах.
+2. Google Chrome нээж, хаягийн мөрөнд `chrome://extensions/` гэж бичээд орох.
+3. **Хөгжүүлэгчийн горим** (Developer mode)-ыг асаах — баруун дээд буланд байдаг унтраалга.
+4. **Load unpacked** дээр дарж, өргөтгөлийн файлууд байрлах хавтсыг сонгох.
 
-### 1. Install the Extension
-1. Clone or download this repository to your local machine.
-2. Open Google Chrome and navigate to `chrome://extensions/`.
-3. Enable **Developer mode** (toggle in the top right corner).
-4. Click **Load unpacked** and select the folder containing this extension's files.
-
-### 2. Configure and Run 
-1. Navigate to any Coursera course page inside the `/learn/` path.
-2. Click the **Coursera Auto Solver** icon in your Chrome toolbar.
-3. Automatically mark all videos as complete by clicking **Complete Section Materials**, or extract questions by clicking **Copy All Questions**.
-4. To automatically solve quizzes directly within your browser, get a free Google Gemini API key from [Google AI Studio](https://ai.google.dev/aistudio), paste it into the UI, click **Save Key**, and then click **Solve Current Quiz**.
+### 2. Тохируулж ажиллуулах
+1. Coursera дээр `/learn/` замтай аливаа курсын хуудас руу орох.
+2. Chrome-ийн хэрэгслийн мөрөнд **Coursera Auto Solver**-ийн дүрс дээр дарна.
+3. Бүх видеог автоматаар дуусгахын тулд **Complete Section Materials** (цэнхэр цонхонд **Complete Materials** гэж гарч болно) товчийг дарна; асуултуудыг гаргахын тулд **Copy All Questions** (**Copy Questions Only**) товчийг дарна.
+4. Хөтөч дотор шалгалтыг автоматаар бөглүүлэхийн тулд [Google AI Studio](https://ai.google.dev/aistudio)-аас үнэгүй Google Gemini API түлхүүр авч, цонхонд нааж **Save Key**, дараа нь **Solve Current Quiz** дарна.
 
 ***
 
-Created by [YG](https://github.com/Youssef-Ghafir)
+Бүтээгч: [YG](https://github.com/Youssef-Ghafir)
